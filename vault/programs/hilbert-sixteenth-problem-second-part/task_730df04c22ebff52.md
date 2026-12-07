@@ -4,7 +4,7 @@ type: step
 program: "hilbert-sixteenth-problem-second-part"
 title: "Give a certified transverse return-map regression for the invariant-circle boundary"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 10
 downstream: 0
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/hilbert-sixteenth-problem-second-part/#step-tas
 tags:
   - agihome/step
   - agihome/program/hilbert-sixteenth-problem-second-part
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Give a certified transverse return-map regression for the invariant-circle boundary
 
-Program: [[programs/hilbert-sixteenth-problem-second-part/index|Hilbert's Sixteenth Problem, Second Part]] · Status: `verified` · Kind: `think` · Weight: 10
+Program: [[programs/hilbert-sixteenth-problem-second-part/index|Hilbert's Sixteenth Problem, Second Part]] · Status: `open` · Kind: `think` · Weight: 10
 
 ## Statement
 

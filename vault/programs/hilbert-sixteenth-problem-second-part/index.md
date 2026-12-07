@@ -28,7 +28,7 @@ For every degree n >= 2, prove finiteness and determine the maximal number and p
 - [[programs/hilbert-sixteenth-problem-second-part/frt_8c992bc3d87c|Push the frontier: Hilbert's Sixteenth Problem, Second Part]] `verified` · w60
 - [[programs/hilbert-sixteenth-problem-second-part/pm-039-formalize|Formalize Hilbert's Sixteenth Problem, Second Part in Lean 4]] `verifying` · w20
 - [[programs/hilbert-sixteenth-problem-second-part/pm-039-frontier|Map barriers, subcases & attack frontier for Hilbert's Sixteenth Problem, Second Part]] `open` · w30
-- [[programs/hilbert-sixteenth-problem-second-part/task_730df04c22ebff52|Give a certified transverse return-map regression for the invariant-circle boundary]] `verified` · w10
+- [[programs/hilbert-sixteenth-problem-second-part/task_730df04c22ebff52|Give a certified transverse return-map regression for the invariant-circle boundary]] `open` · w10
 
 <!-- agihome:end -->
 
